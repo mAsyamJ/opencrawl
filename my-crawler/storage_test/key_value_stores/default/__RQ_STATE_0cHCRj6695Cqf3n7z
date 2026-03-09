@@ -1,0 +1,16 @@
+{
+  "sequence_counter": 3,
+  "forefront_sequence_counter": 0,
+  "forefront_requests": {},
+  "regular_requests": {
+    "https://www.drips.network/wave/stellar/issues": 0,
+    "https://www.drips.network/wave/stellar/issues/5b2ca586-3abe-4225-97bd-669feb9441b1": 1,
+    "https://www.drips.network/wave/stellar/issues/0f874c61-6893-4b01-a477-7fc3b04114db": 2
+  },
+  "in_progress_requests": [],
+  "handled_requests": [
+    "https://www.drips.network/wave/stellar/issues/5b2ca586-3abe-4225-97bd-669feb9441b1",
+    "https://www.drips.network/wave/stellar/issues",
+    "https://www.drips.network/wave/stellar/issues/0f874c61-6893-4b01-a477-7fc3b04114db"
+  ]
+}

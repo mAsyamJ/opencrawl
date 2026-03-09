@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "test_run_001",
+  "issue_id": "a1b2c3d4e5f6",
+  "source_url": "https://www.drips.network/wave/stellar/issues/abc123",
+  "problem_statement": "The wallet must support signing transactions for Soroban smart contracts.",
+  "requirements": ["Must support multi-sig", "Should integrate with existing SDK", "Need to validate contract call format"],
+  "acceptance_criteria": ["Unit tests for signing flow", "Documentation updated", "Given a valid contract call, when user signs, then transaction is broadcast"],
+  "tags": ["wallet", "soroban"],
+  "technical_categories": ["wallet", "SDK", "smart_contract"],
+  "title": "Fix wallet signing for Soroban smart contracts",
+  "body_snippet": "The wallet must support signing...",
+  "github_context_urls": ["https://github.com/stellar/js-stellar-sdk/issues/42"]
+}

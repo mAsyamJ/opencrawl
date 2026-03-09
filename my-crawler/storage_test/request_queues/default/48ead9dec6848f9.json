@@ -1,0 +1,16 @@
+{
+  "unique_key": "https://www.drips.network/wave/stellar/issues",
+  "url": "https://www.drips.network/wave/stellar/issues",
+  "method": "GET",
+  "payload": null,
+  "headers": {},
+  "user_data": {
+    "__crawlee": {
+      "state": 4
+    }
+  },
+  "retry_count": 0,
+  "no_retry": false,
+  "loaded_url": null,
+  "handled_at": "2026-02-20 08:41:38.141431+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "test_run_001",
+  "issue_id": "a1b2c3d4e5f6",
+  "candidates": [
+    {
+      "type": "pr",
+      "url": "https://github.com/stellar/js-stellar-sdk/pull/100",
+      "repo": "stellar/js-stellar-sdk",
+      "title": "Add Soroban signing support",
+      "body": "Implements multi-sig and contract call validation",
+      "merged": true,
+      "closed_at": "2024-01-15T10:00:00Z",
+      "state": "closed"
+    },
+    {
+      "type": "issue",
+      "url": "https://github.com/stellar/js-stellar-sdk/issues/42",
+      "repo": "stellar/js-stellar-sdk",
+      "title": "Wallet signing for Soroban",
+      "body": "",
+      "merged": null,
+      "closed_at": "2024-01-10T00:00:00Z",
+      "state": "closed"
+    }
+  ]
+}

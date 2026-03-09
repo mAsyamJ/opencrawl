@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "5ae9dab310d7_1771576893",
+  "timestamp": "2026-02-20T08:41:41.259535Z",
+  "type": "issue",
+  "url": "https://www.drips.network/wave/stellar/issues/0f874c61-6893-4b01-a477-7fc3b04114db",
+  "title": "Market Cancellation & Global Refund Logic | Stellar Wave |",
+  "body_snippet": "WANT SOME COOKIES? 🍪\n\nDrips Wave only uses essential cookies for strict technical reasons and to improve your experience. We never sell your data.\n\nReject\nConfigure\nAccept all\nLog in\nWave Programs\n/\nStellar\n/\nIssues\nSearch\nFilter\n1\n \nSort\nUpdated At Created At Points\nApply sorting\nSTATUS\nOpen\nClosed\nAPPLICANT ASSIGNMENT\nAssigned to an applicant\nNot assigned\nAPPLICATIONS\nHas applications\nNo applications\nPULL REQUESTS\nHas linked PR\nNo linked PR\nREPOSITORY\nBrowse repos\nAny\nREPO LANGUAGES\nAny\nReset to default\nApply filters\n4295 matches\n200 Points\nAssigned\nDue Feb 26\n#32 Payment Form Page (/bills/payment/[billerId])\nkellymusk/Aframp\n200 Points\nAssigned\nDue Feb 26\n#31 Category Page (/bills/[category])\nkellymusk/Aframp\n200 Points\nAssigned\nDue Feb 26\n#94 Create Provider Analytics Dashboard\nAgesEmpire/StellarSwipe-Backends\n150 Points\nAssigned\nDue Feb 26\n#4 Implement wallet connection with Freighter\nstellarmarket-labs/stellar-market\n200 Points\nAssigned\nDue Feb 26\n#16 Add deployment batch operations\n0xVida/stellar-suite\n200 Points\n#16 Market Cancellation & Global Refund Logic\nsolutions-plug/predictIQ\n200 Points\n#15 Multi-Asset Support & Decimal Precision Handling\nsolutions-plug/predictIQ\n200 Points\n#14 Multisig Emergency \"Pause\" & Recovery\nsolutions-plug/predictIQ\n200 Points\n#13 Automated Gas Benchmarking & Instruction Optimization\nsolutions-plug/predictIQ\n200 Points\n#12 State Footprint & TTL Management (Persistent Storage)\nsolutions-plug/predictIQ\n#16 Market Cancellation & Global Refund Logic\nsolutions-plug/predictIQ\n\nDescriptions:\n\nIssue #10:\n\nDeveloper Goal: Provide a safety net if a market becomes unresolvable.\n\nDetailed Requirements:\n\nTriggers: Admin override OR Community vote exceeding a \"Failed Market\" threshold.\nZero-Fee Policy: Ensure the calculate_fee module is bypassed during refunds. Users get back 100% of their principal.\n\nVerification Checklist:\n\n Trigger a market cancellation. Verify that withdraw_refund returns exactly the amount the user bet.\n Verify the contract's fee treasury does not increase during the refund phase.\n git checkout -b features/issue-1-advanced-payout-rewards\n Pr Request create your pr against develop branch\nShow more\nApplications\nApply to work on this issue\nCreation Date (oldest first)\nCreation Date (oldest first)\n\nNo applications yet\n\nNo-one has applied to this issue in the current Wave.\n\nShare apply link\nView on GitHub\nASSIGNED APPLICANT\n\nNo applicant assigned.\n\nWAVE PROGRAM\nStellar\nORG\nsolutions-plug\nADDED BY\nhman38705\nPOINTS\nBase Points\n100\nComplexity Bonus\n+100\nTotal\n200\nCOMPLEXITY\n\nHigh",
+  "github_context_urls": [
+    "https://github.com/solutions-plug/predictIQ",
+    "https://github.com/solutions-plug/predictIQ/issues/16"
+  ],
+  "points": null,
+  "status": null,
+  "repository_context": null,
+  "failure_metadata": null,
+  "drips_issue_url": "https://www.drips.network/wave/stellar/issues/0f874c61-6893-4b01-a477-7fc3b04114db",
+  "github_url": "https://github.com/solutions-plug/predictIQ",
+  "all_links_count": 30
+}

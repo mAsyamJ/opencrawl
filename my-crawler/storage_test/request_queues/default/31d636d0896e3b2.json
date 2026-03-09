@@ -1,0 +1,18 @@
+{
+  "unique_key": "https://www.drips.network/wave/stellar/issues/5b2ca586-3abe-4225-97bd-669feb9441b1",
+  "url": "https://www.drips.network/wave/stellar/issues/5b2ca586-3abe-4225-97bd-669feb9441b1",
+  "method": "GET",
+  "payload": null,
+  "headers": {},
+  "user_data": {
+    "__crawlee": {
+      "state": 4,
+      "crawlDepth": 1
+    },
+    "label": "ISSUE"
+  },
+  "retry_count": 0,
+  "no_retry": false,
+  "loaded_url": null,
+  "handled_at": "2026-02-20 08:41:41.277479+00:00"
+}

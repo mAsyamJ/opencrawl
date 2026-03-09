@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "5ae9dab310d7-1771576893",
+  "timestamp": "2026-02-20T08:41:47.353795Z",
+  "issue_id": "31d636d0896e3b22",
+  "source_url": "https://www.drips.network/wave/stellar/issues/5b2ca586-3abe-4225-97bd-669feb9441b1",
+  "problem_statement": "Automated Gas Benchmarking & Instruction Optimization | Stellar Wave |\n\nWANT SOME COOKIES? 🍪\n\nDrips Wave only uses essential cookies for strict technical reasons and to improve your experience. We never sell your data.",
+  "requirements": [
+    "see Issue #1).\nStorage Costs: Optimize the Market struct using Option instead of large default integers where possible to save on ledger footprint costs."
+  ],
+  "acceptance_criteria": [],
+  "tags": [
+    "32",
+    "31",
+    "94",
+    "4",
+    "16",
+    "16",
+    "15",
+    "14",
+    "13",
+    "12",
+    "13",
+    "7",
+    "1"
+  ],
+  "technical_categories": [
+    "wallet",
+    "protocol",
+    "tooling",
+    "CI",
+    "smart_contract"
+  ],
+  "title": "Automated Gas Benchmarking & Instruction Optimization | Stellar Wave |",
+  "body_snippet": "WANT SOME COOKIES? 🍪\n\nDrips Wave only uses essential cookies for strict technical reasons and to improve your experience. We never sell your data.\n\nReject\nConfigure\nAccept all\nLog in\nWave Programs\n/\nStellar\n/\nIssues\nSearch\nFilter\n1\n \nSort\nUpdated At Created At Points\nApply sorting\nSTATUS\nOpen\nClosed\nAPPLICANT ASSIGNMENT\nAssigned to an applicant\nNot assigned\nAPPLICATIONS\nHas applications\nNo applications\nPULL REQUESTS\nHas linked PR\nNo linked PR\nREPOSITORY\nBrowse repos\nAny\nREPO LANGUAGES\nAny\nReset to default\nApply filters\n4295 matches\n200 Points\nAssigned\nDue Feb 26\n#32 Payment Form Page (/bills/payment/[billerId])\nkellymusk/Aframp\n200 Points\nAssigned\nDue Feb 26\n#31 Category Page (/bills/[category])\nkellymusk/Aframp\n200 Points\nAssigned\nDue Feb 26\n#94 Create Provider Analytics Dashboard\nAgesEmpire/StellarSwipe-Backends\n150 Points\nAssigned\nDue Feb 26\n#4 Implement wallet connection with Freighter\nstellarmarket-labs/stellar-market\n200 Points\nAssigned\nDue Feb 26\n#16 Add deployment batch operations\n0xVida/stellar-suite\n200 Points\n#16 Market Cancellation & Global Refund Logic\nsolutions-plug/predictIQ\n200 Points\n#15 Multi-Asset Support & Decimal Precision Handling\nsolutions-plug/predictIQ\n200 Points\n#14 Multisig Emergency \"Pause\" & Recovery\nsolutions-plug/predictIQ\n200 Points\n#13 Automated Gas Benchmarking & Instruction Optimization\nsolutions-plug/predictIQ\n200 Points\n#12 State Footprint & TTL Management (Persistent Storage)\nsolutions-plug/predictIQ\n#13 Automated Gas Benchmarking & Instruction Optimization\nsolutions-plug/predictIQ\n\nDescriptions:\n\nIssue #7:\n\nDeveloper Goal: Ensure the contract stays within Soroban's strict CPU and memory limits, especially during the iteration over many outcomes or bettors.\n\nDetailed Tasks:\n\nIteration Audit: Review resolve_market and any potential loop that iterates over a Vec.\nAsymptotic Logic: If a market has thousands of winners, switch from \"Push\" payouts (one transaction) to \"Pull\" payouts (each user claims their own - see Issue #1).\nStorag",
+  "github_context_urls": [
+    "https://github.com/solutions-plug/predictIQ",
+    "https://github.com/solutions-plug/predictIQ/issues/13"
+  ]
+}
